@@ -2,11 +2,15 @@
 <html>
 <head>
     <title>My Watchlist</title>
+    <!-- favicon using Twemoji film clapperboard -->
+    <link rel="icon" href="https://twemoji.maxcdn.com/v/latest/72x72/1f3ac.png" type="image/png">
     <link rel="stylesheet" href="style.css">
+    <!-- optionally include Font Awesome for nicer icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pb..." crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
     <header class="site-header">
-        <h1>🎬 My Watch Tracker</h1>
+        <h1><i class="fas fa-film"></i> My Watch Tracker</h1>
         <div class="add-movie">
             <input type="text" id="imdbInput" placeholder="Enter IMDb ID (tt1234567)">
             <button onclick="addMovie()">Add</button>
